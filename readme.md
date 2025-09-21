@@ -23,7 +23,7 @@
 9. Using EKS with Managed Node Groups to control nodes and their autoscaling (We Can use Fargate also, however in my personal experience Fargate can take about 5 minutes for node to actually join the cluster)
 We can use Ingress Controller like Nginx inside EKS to host our application. 
 
-### High Level thinking on Automated Tests
+### Tests
 1. Making sure Developer has Unit Test Coverage (Implementing Code Scan such as Sonarqube)
 2. Running Unit Tests (Automating Unit Tests as a PR checks or making it mandatory in Continuous Integration Workflow)
 3. Regression Tests (Making sure that changes we are deploying are not breaking the existing or new features to break). 
